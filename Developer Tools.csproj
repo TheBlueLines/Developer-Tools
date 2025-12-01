@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows7.0</TargetFramework>
+    <RootNamespace>Developer_Tools</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>wrench.ico</ApplicationIcon>
+    <NoWin32Manifest>true</NoWin32Manifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <COMReference Include="IWshRuntimeLibrary">
+      <WrapperTool>tlbimp</WrapperTool>
+      <VersionMinor>0</VersionMinor>
+      <VersionMajor>1</VersionMajor>
+      <Guid>f935dc20-1cf0-11d0-adb9-00c04fd58a0b</Guid>
+      <Lcid>0</Lcid>
+      <Isolated>false</Isolated>
+      <EmbedInteropTypes>true</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="wrench.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Auram">
+      <HintPath>..\Auram\API\bin\Debug\net10.0\Auram.dll</HintPath>
+    </Reference>
+    <Reference Include="GitHub">
+      <HintPath>..\GitHub API\bin\Debug\net10.0\GitHub.dll</HintPath>
+    </Reference>
+    <Reference Include="Tools">
+      <HintPath>..\Tools\bin\Debug\net10.0\Tools.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
